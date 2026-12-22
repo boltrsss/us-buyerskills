@@ -1,0 +1,1 @@
+import{l as u,u as c,n as t,o as l,q as a}from"./BavI1MIA.js";function s(n){t===null&&u(),l&&t.l!==null?f(t).m.push(n):c(()=>{const o=a(n);if(typeof o=="function")return o})}function r(n){t===null&&u(),s(()=>()=>a(n))}function f(n){var e;var o=n.l;return(e=o.u)!=null?e:o.u={a:[],b:[],m:[]}}export{r as a,s as o};

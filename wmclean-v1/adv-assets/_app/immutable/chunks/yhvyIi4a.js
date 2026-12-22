@@ -1,0 +1,1 @@
+const e="/adv-assets";function n(s){const a=String(s||"").replace(/^\/+/,"");return"".concat(e,"/").concat(a)}function r(s){return String(s||"").replace(/\/(?:adv-assets\/)?landings\//g,"".concat(e,"/landings/")).replace(/\/(?:adv-assets\/)?prelends\//g,"".concat(e,"/prelends/"))}export{n as c,r as s};

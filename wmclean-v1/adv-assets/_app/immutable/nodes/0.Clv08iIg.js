@@ -1,0 +1,1 @@
+import{c as m,b as n}from"../chunks/Dcx-3wsR.js";import{a1 as p}from"../chunks/BavI1MIA.js";import{s as e}from"../chunks/CJ7ySuxH.js";function f(r,a){var o=m(),t=p(o);e(t,()=>a.children),n(r,o)}export{f as component};
